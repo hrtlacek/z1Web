@@ -2,7 +2,7 @@
   .logo {
     display: block;
     margin: 0 auto;
-    width: 250px;
+    width: clamp(100px, 25vw, 300px);
     max-width: 20%;
     height: auto;
   }

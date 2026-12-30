@@ -9,6 +9,54 @@
     <h1>z<sup>+1</sup></h1>
     <p>A node-based environment for experimental sound synthesis. Free Download at <a href="https://github.com/hrtlacek/z1_public/releases">gitub</a></p>
 
+    <h2> What? </h2>
+
+    <p>This is a (not yet open source) rust based tool for composition, sound design, exploration of signal processing concepts with support for symbolic analysis of those. Inspiration is taken from Environments such as Max/MSP, Puredata, Supercollider, python, Simulink, FAUST, TouchDesigner.
+    Tested on Linux (Manjaro, Arch) and Mac OS.</p>
+
+    <p>The aim of this project is to tightly connect:
+    <ul>
+        <li> artistic expression </li>
+        <li> scientific exploration and technical development </li>
+        <li> Communication / Documentation </li>
+    </ul>
+    An example of such a tight integration of these principles is that every abstraction developed by a user can have a <a =href="https://marimo.io/">marimo notebook</a> attached for development, documentation, demonstration and unit testing.
+
+    This Project is heavily based on AI written code. See AI-FAQ down below.
+</p>
+
+<h2>Why?<h2>
+<ul>
+In comparison to the environments listed above, the following features/ideas are (more) emphasized in this project:
+<li> Almost everything can be done on the Keyboard/with shortcuts.</li>
+<li> Everything is *multichannel* or even Matrix compatible.</li>
+<li> An integrated *Timeline* + support for independent patcher timelines.</li>
+<li> Nodes can be rotated, leading to *cleaner block diagrams*.</li>
+<li> *single-sample delay feedbacks* can be used everywhere.</li>
+<li> Support for latex/math expressions in nodes, rendered latex-like</li>
+<li> comments support markdown and math, leading to comprehensible documentation.</li>
+<li> Easy *offline rendering* from the command line</li>
+<li> Full *Linux* support</li>
+<li> sample-accurate timing in message domain.</li>
+<li> Realtime processing with a *CLI* (no gui)</li>
+<li> native *complex numbers* / signals support</li>
+<li> *Symbolic analysis* of LTI networks, stability analysis with 1 click</li>
+<li> Tight *python integration* (marimo notebooks for test-driven development of patches, buffer contents can be generated via python scripts, and more) </li>
+<li> *modern look* and feel, rich tools for signal and system inspection (Spectrum, spectrogram, oscilloscope, cross-correlation, histogram plots, IR plots while parameters change, etc)</li>
+<li> Simple and quick ways to create complex *polyphony* (polybox)</li>
+<li> built-in *mixing tools* (fader node with solo and mute, a shortcut to bypass any node)</li>
+<li> a vim-like text editor mode that is even more keyboard friendly.</li>
+</ul>
+<h2> Get started </h2>
+For the moment, go to [Releases](https://github.com/hrtlacek/z1_public/releases) and install.
+
+- **macOS (Apple Silicon):** unzip, move `Z1.app` to `/Applications`, then **right-click → Open** the first time (the app isn't signed with a paid Apple account). If macOS says it is damaged, run `xattr -dr com.apple.quarantine /Applications/Z1.app` and try again. Audio input (`Adc`) may not work in the app yet.
+- **Linux (x86_64):** `tar -xzf z1-linux-x86_64-vX.Y.Z.tar.gz`, then run `./z1` inside the extracted folder. Needs ALSA (`libasound2`) on the system.
+- **Optional:** the Python features (Analyze panel, console, notebooks, buffer scripts) need [`uv`](https://docs.astral.sh/uv/getting-started/installation/).
+
+Then, go to [`tutorial.md`](tutorial.md) or simply open some of the patches that come with the software and explore.
+
+</p>
     <img src="images/cover.jpg" alt="Image of the software">
    
 
